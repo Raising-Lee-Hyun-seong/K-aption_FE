@@ -179,3 +179,7 @@ Remove-Item Env:KAPTION_LIVE_MEDIA
 ```
 
 타입·빌드 성공은 모델의 번역 품질을 보장하지 않습니다. 번역 검증 실패 구간은 재생 화면에 표시되며 의미 정확도 평가는 별도로 수행해야 합니다.
+
+## 라이선스
+
+Apache License 2.0. 전문은 [LICENSE](LICENSE)에 있습니다. 백엔드 저장소([K-aption_BE](https://github.com/Raising-Lee-Hyun-seong/K-aption_BE))와 같은 라이선스입니다.
